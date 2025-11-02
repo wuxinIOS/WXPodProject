@@ -1,0 +1,22 @@
+{
+  "name": "WXCocoPodProject",
+  "version": "0.1.0",
+  "summary": "A short description of WXCocoPodProject.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/wuxinIOS/WXCocoPodProject",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "wuxinIOS": "wuxinIOS@163.com"
+  },
+  "source": {
+    "git": "https://github.com/wuxinIOS/WXCocoPodProject.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "10.0"
+  },
+  "source_files": "WXCocoPodProject/Classes/**/*"
+}

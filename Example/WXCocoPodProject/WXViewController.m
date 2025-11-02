@@ -7,6 +7,7 @@
 //
 
 #import "WXViewController.h"
+#import "WXESIMSignManager.h"
 
 @interface WXViewController ()
 
@@ -18,6 +19,8 @@
 {
     [super viewDidLoad];
 	// Do any additional setup after loading the view, typically from a nib.
+    [[WXESIMSignManager shareSignMgr] getToken];
+    [[WXESIMSignManager shareSignMgr] startRequestCheckEgliblity];
 }
 
 - (void)didReceiveMemoryWarning

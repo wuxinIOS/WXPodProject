@@ -1,0 +1,6 @@
+framework module WXCocoPodProject {
+  umbrella header "WXCocoPodProject-umbrella.h"
+
+  export *
+  module * { export * }
+}

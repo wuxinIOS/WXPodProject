@@ -1,0 +1,16 @@
+PODS:
+  - WXCocoPodProject (0.1.0)
+
+DEPENDENCIES:
+  - WXCocoPodProject (from `../`)
+
+EXTERNAL SOURCES:
+  WXCocoPodProject:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  WXCocoPodProject: 81d8081bd3bfcdce4d01e64fa7494262cd094198
+
+PODFILE CHECKSUM: 77dbd103413ffdd75fc3fc41ad5a1beebb4fa903
+
+COCOAPODS: 1.9.3
