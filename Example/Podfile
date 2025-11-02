@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '10.0'
+
+target 'WXCocoPodProject_Example' do
+  pod 'WXCocoPodProject', :path => '../'
+
+  target 'WXCocoPodProject_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end
