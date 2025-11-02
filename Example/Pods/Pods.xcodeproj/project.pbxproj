@@ -40,17 +40,17 @@
 
 /* Begin PBXFileReference section */
 		00FB9AE57B3245CFEB342A4C89D97C06 /* Pods-WXCocoPodProject_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-WXCocoPodProject_Tests-umbrella.h"; sourceTree = "<group>"; };
-		197496F9DDF227046CDFB43554C70C5A /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
-		20804C851E33E0DA4C76F58E2D66613C /* WXCocoPodProject.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = WXCocoPodProject.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		197496F9DDF227046CDFB43554C70C5A /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		20804C851E33E0DA4C76F58E2D66613C /* WXCocoPodProject.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = WXCocoPodProject.podspec; sourceTree = "<group>"; tabWidth = 2; };
 		2AA69C181668C1D7141EECA22229A791 /* Pods-WXCocoPodProject_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-WXCocoPodProject_Example-frameworks.sh"; sourceTree = "<group>"; };
 		2D417070358FF22F4952944A37A4542B /* Pods-WXCocoPodProject_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-WXCocoPodProject_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
 		2E1CCFDCAC1FAD32C12551A977807B3B /* Pods-WXCocoPodProject_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-WXCocoPodProject_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
 		2E7E36A06AFC94321E2ECC4F9B8462E3 /* WXCocoPodProject.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WXCocoPodProject.debug.xcconfig; sourceTree = "<group>"; };
 		3212113385A8FBBDB272BD23C409FF61 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS12.2.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		3DD0C29B318C1FEB60849363C1D799CE /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		3DD0C29B318C1FEB60849363C1D799CE /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		3ECD29E8EE8046E970A7E4DA73D4BD35 /* WXESIMSignManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = WXESIMSignManager.h; sourceTree = "<group>"; };
 		3F549BD56E0BEEC8D60EEBC8DE3B91ED /* WXCocoPodProject.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = WXCocoPodProject.modulemap; sourceTree = "<group>"; };
-		43E62BE59CE49DFF19688E4902E2AECF /* Pods_WXCocoPodProject_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_WXCocoPodProject_Tests.framework; path = "Pods-WXCocoPodProject_Tests.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		43E62BE59CE49DFF19688E4902E2AECF /* Pods_WXCocoPodProject_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_WXCocoPodProject_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		499D89947BA0B5162AE6BD625DF186B4 /* Pods-WXCocoPodProject_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-WXCocoPodProject_Example.release.xcconfig"; sourceTree = "<group>"; };
 		557A60A05465A7A95392C271D37E3F3A /* Pods-WXCocoPodProject_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-WXCocoPodProject_Tests.release.xcconfig"; sourceTree = "<group>"; };
 		560E1646493365965F5B0E647C2063FC /* Pods-WXCocoPodProject_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-WXCocoPodProject_Tests-dummy.m"; sourceTree = "<group>"; };
@@ -65,13 +65,13 @@
 		93A26A7B275CA6961F22882BB60DBBA7 /* WXCocoPodProject-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "WXCocoPodProject-umbrella.h"; sourceTree = "<group>"; };
 		95E89334959FE9C1F24522D92BB9D423 /* Pods-WXCocoPodProject_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-WXCocoPodProject_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
 		9CEF9B4AC30F04E616DC3DB80B60F76A /* Pods-WXCocoPodProject_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-WXCocoPodProject_Example-Info.plist"; sourceTree = "<group>"; };
-		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		A715B81748588274160BE08F3F753BC9 /* Pods-WXCocoPodProject_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-WXCocoPodProject_Example-dummy.m"; sourceTree = "<group>"; };
 		B18E351CB9D129D34D7E5F8E8658132D /* Pods-WXCocoPodProject_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-WXCocoPodProject_Example.debug.xcconfig"; sourceTree = "<group>"; };
 		B3A91FCA68CD2708E991841BFC292360 /* Pods-WXCocoPodProject_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-WXCocoPodProject_Example-acknowledgements.plist"; sourceTree = "<group>"; };
 		C5CE0F0B7DF43886444B25191ECA91EB /* Pods-WXCocoPodProject_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-WXCocoPodProject_Example.modulemap"; sourceTree = "<group>"; };
-		D8BBE58FAD00F2278B7BC521BBD5B1E0 /* WXCocoPodProject.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = WXCocoPodProject.framework; path = WXCocoPodProject.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		E43F326FFEC59AB7C8099F3142974D6D /* Pods_WXCocoPodProject_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_WXCocoPodProject_Example.framework; path = "Pods-WXCocoPodProject_Example.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8BBE58FAD00F2278B7BC521BBD5B1E0 /* WXCocoPodProject.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = WXCocoPodProject.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E43F326FFEC59AB7C8099F3142974D6D /* Pods_WXCocoPodProject_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_WXCocoPodProject_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		EAC2ED3EEEE1B62B8F4F417BB7258D1F /* ReplaceMe.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ReplaceMe.m; path = WXCocoPodProject/Classes/ReplaceMe.m; sourceTree = "<group>"; };
 		F7DE67791ADBE0545FBBD51B9D74C7F1 /* WXCocoPodProject.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = WXCocoPodProject.release.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -677,8 +677,7 @@
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRIP_INSTALLED_PRODUCT = NO;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
 				SWIFT_VERSION = 5.0;
 				SYMROOT = "${SRCROOT}/../build";
 			};
